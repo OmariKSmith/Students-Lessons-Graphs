@@ -1,0 +1,29 @@
+# Six-degrees sample social network
+# Format: person1,person2,weight  (lower weight = stronger connection)
+
+# Core friend group
+Alice,Bob,0.2
+Alice,Carol,0.9
+Bob,Dave,0.3
+Bob,Eve,0.7
+Carol,Frank,0.4
+Dave,Grace,0.5
+Eve,Henry,0.6
+Frank,Ivy,0.2
+Grace,Jack,0.8
+Henry,Kate,0.3
+
+# Cross connections
+Alice,Dave,1.5
+Carol,Eve,0.8
+Bob,Frank,1.2
+Dave,Henry,0.4
+Grace,Kate,0.2
+Ivy,Jack,0.6
+
+# Bridge connections
+Jack,Kate,0.1
+Kate,Alice,2.0
+Frank,Grace,0.9
+Henry,Ivy,0.7
+Zara,Zara,0.0
